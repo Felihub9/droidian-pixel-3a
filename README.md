@@ -220,7 +220,7 @@ d'escriptori **Phosh**. La contrasenya de desbloqueig per defecte sol ser `1234`
 Els textos i les fotos d'aquest repositori es distribueixen sota la llicència
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): pots
 copiar-los i adaptar-los citant-ne l'autoria, no se'n pot fer ús comercial i les
-adaptacions s'han de compartir amb la mateixa llicència. Vegeu el fitxer `LICENSE`.
+adaptacions s'han de compartir amb la mateixa llicència. Vegeu el fitxer [`LICENSE`](LICENSE).
 Només cobreix el contingut original d'aquest repositori, no les obres de tercers que
 s'hi esmenten o s'hi enllacen (Droidian, Google, Debian…), que tenen les seves pròpies llicències.
 
